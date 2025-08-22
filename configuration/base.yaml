@@ -1,0 +1,14 @@
+---
+application:
+  host: 0.0.0.0
+  jwt_secret: <your-secret>
+  iss: <your-iss>
+  port: 8361
+database:
+  database_name: mini_mall
+  host: 127.0.0.1
+  password: password
+  port: 5433
+  require_ssl: false
+  username: postgres
+  timeout_milliseconds: 10000
