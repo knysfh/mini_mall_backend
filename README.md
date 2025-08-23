@@ -12,7 +12,7 @@
 
 ## 🛠️ 技术栈 (Tech Stack)
 
-*   **后端框架**: [Rust](https://www.rust-lang.org/) / [Axum](https://github.com/tokio-rs/axum)
+*   **后端框架**: [Rust(1.85.0)](https://www.rust-lang.org/) / [Axum](https://github.com/tokio-rs/axum)
 *   **API 网关**: [Kong Gateway](https://konghq.com/kong)
 *   **鉴权方案**: [JSON Web Tokens (JWT)](https://jwt.io/)
 *   **数据库**: [PostgreSQL](https://www.postgresql.org/)
@@ -137,3 +137,9 @@ curl --location 'http://<your-ip>:8000/api/v1/auth/register' \
     "deviceName": "macos 18.0"
 }'
 ```
+
+## 📖 项目参考 (Acknowledgements)
+
+- [zero-to-production](https://github.com/LukeMathWalker/zero-to-production)
+
+- [Flutter-Actix-App](https://github.com/thomassimmer/Flutter-Actix-App)
