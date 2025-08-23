@@ -1,4 +1,4 @@
-# 积分商城 (Rust + Axum + Kong)
+# 积分商城后端 (Rust + Axum + Kong)
 
 一个基于 Rust/Axum 构建的现代化、高性能积分商城后端项目，通过 Kong API 网关实现统一的认证和流量管理。
 
@@ -11,6 +11,8 @@
 *   🏗️ **现代化架构**: 微服务网关模式，职责分离，高内聚低耦合，易于扩展和维护。
 
 ## 🛠️ 技术栈 (Tech Stack)
+
+_项目配套的前端页面[mini_mall_frontend](https://github.com/knysfh/mini_mall_frontend)_
 
 *   **后端框架**: [Rust(1.85.0)](https://www.rust-lang.org/) / [Axum](https://github.com/tokio-rs/axum)
 *   **API 网关**: [Kong Gateway](https://konghq.com/kong)
